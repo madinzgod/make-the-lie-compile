@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "I need one more package to blame in the postmortem, and all 900 "
-    "current ones have already hired lawyers."
+    "Deleting my import would mean admitting I can write four lines "
+    "myself, and then what were the other 900 packages for?"
 )
 
 assert 1 <= len(LINE) <= 200

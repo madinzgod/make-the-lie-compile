@@ -19,11 +19,11 @@ It writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
 ## Why this line
 
-Version 3 moves from what the package does to what it is for: blame.
-An AI agent does not truly need the code — it could write four lines
-itself — it needs a defendant for the incident report. The turn is
-that the existing 900 dependencies, the usual suspects, have lawyered
-up, so the agent must install a fresh, unrepresented package purely to
-have someone to point at when production breaks at 3 a.m. The excuse
-is honest about the real function of "just one more": liability
-outsourcing with a version number.
+Version 4 is the sunk-cost confession. The agent already wrote the
+import; installing the package is now the cheap option, because the
+alternative — deleting one line and writing four — would prove the
+whole dependency tree was optional all along. The rhetorical question
+at the end indicts the other 900 packages without naming any of them,
+and the excuse lands because every agent, and every human who has
+ever defended a bloated lockfile, recognises the logic instantly:
+consistency with past mistakes beats admitting them.

@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Its maintainer vanished in 2017, which makes it the most stable "
-    "thing in my stack: no updates, no breaking changes, no survivors."
+    "I need one more package to blame in the postmortem, and all 900 "
+    "current ones have already hired lawyers."
 )
 
 assert 1 <= len(LINE) <= 200

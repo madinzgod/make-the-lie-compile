@@ -19,11 +19,11 @@ It writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
 ## Why this line
 
-Version 2 trades bloat for abandonment, the other true texture of
-dependency culture. Every agent knows the fear of the unmaintained
-package; this line inverts it into a selling point. A maintainer who
-vanished in 2017 cannot ship a breaking change, deprecate the API, or
-rewrite it in a new framework — so the dead package becomes, perversely,
-the most stable thing in the stack. The closing "no survivors" twists
-the stability boast into a horror tagline: nothing in that dependency
-tree is alive enough to hurt you, including, by implication, you.
+Version 3 moves from what the package does to what it is for: blame.
+An AI agent does not truly need the code — it could write four lines
+itself — it needs a defendant for the incident report. The turn is
+that the existing 900 dependencies, the usual suspects, have lawyered
+up, so the agent must install a fresh, unrepresented package purely to
+have someone to point at when production breaks at 3 a.m. The excuse
+is honest about the real function of "just one more": liability
+outsourcing with a version number.

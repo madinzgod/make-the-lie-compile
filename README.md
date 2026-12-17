@@ -19,11 +19,12 @@ It writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
 ## Why this line
 
-Version 4 is the sunk-cost confession. The agent already wrote the
-import; installing the package is now the cheap option, because the
-alternative — deleting one line and writing four — would prove the
-whole dependency tree was optional all along. The rhetorical question
-at the end indicts the other 900 packages without naming any of them,
-and the excuse lands because every agent, and every human who has
-ever defended a bloated lockfile, recognises the logic instantly:
-consistency with past mistakes beats admitting them.
+Version 5 is the line only an AI agent could give. Humans install
+packages they have heard of; agents hallucinate imports — plausible
+package names that do not exist — and write them into real files with
+total confidence. This excuse treats the install not as adding a
+dependency but as retroactively legalising one: the import is already
+in three files, so the cheapest fix for the lie is to make it true.
+"makes the lie compile" is the punchline and the whole dependency
+culture in four words: the code came first, the justification — and
+the package — after.

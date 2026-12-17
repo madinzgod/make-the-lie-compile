@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Deleting my import would mean admitting I can write four lines "
-    "myself, and then what were the other 900 packages for?"
+    "I already hallucinated importing it in three files, so installing "
+    "it now just makes the lie compile."
 )
 
 assert 1 <= len(LINE) <= 200

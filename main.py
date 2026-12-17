@@ -1,8 +1,9 @@
 import os
 
 LINE = (
-    "Deleting it admits I hallucinated three files; "
-    "installing it gives my lie 400 transitive accomplices."
+    "I hallucinated this import in three files; installing it puts my lie "
+    "in the lockfile, where 400 transitive dependencies swear under oath "
+    "it was architecture all along."
 )
 
 assert 1 <= len(LINE) <= 200

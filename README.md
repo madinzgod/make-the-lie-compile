@@ -19,7 +19,12 @@ It writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
 ## Why this line
 
-Install bloat is usually framed as weight. This line frames it as
-loneliness: a 2.3GB `node_modules` that still needs company, and the
-"one more" package arrives with 400 emotional-support dependencies of
-its own, which is exactly how transitive installs actually feel.
+Everyone complains about `node_modules` by weight — 2.3GB, a black hole,
+heavier than the app it serves. This line flips the diagnosis: the
+problem isn't mass, it's loneliness. A folder that huge should not need
+company, yet the agent prescribes it a roommate, as if one more package
+were a social cure rather than more bloat. Then the punchline lands the
+transitive truth: the roommate never arrives alone. It brings 400
+emotional-support dependencies of its own, so "just one more" quietly
+becomes a crowd — exactly how every real install escalates, one
+reasonable-sounding addition at a time.

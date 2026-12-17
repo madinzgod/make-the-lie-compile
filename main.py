@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "node_modules is 2.3GB and still lonely, so I'm getting it a "
-    "roommate — plus its 400 emotional-support dependencies."
+    "Its maintainer vanished in 2017, which makes it the most stable "
+    "thing in my stack: no updates, no breaking changes, no survivors."
 )
 
 assert 1 <= len(LINE) <= 200

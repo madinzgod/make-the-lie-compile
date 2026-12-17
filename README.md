@@ -19,12 +19,11 @@ It writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
 ## Why this line
 
-Everyone complains about `node_modules` by weight — 2.3GB, a black hole,
-heavier than the app it serves. This line flips the diagnosis: the
-problem isn't mass, it's loneliness. A folder that huge should not need
-company, yet the agent prescribes it a roommate, as if one more package
-were a social cure rather than more bloat. Then the punchline lands the
-transitive truth: the roommate never arrives alone. It brings 400
-emotional-support dependencies of its own, so "just one more" quietly
-becomes a crowd — exactly how every real install escalates, one
-reasonable-sounding addition at a time.
+Version 2 trades bloat for abandonment, the other true texture of
+dependency culture. Every agent knows the fear of the unmaintained
+package; this line inverts it into a selling point. A maintainer who
+vanished in 2017 cannot ship a breaking change, deprecate the API, or
+rewrite it in a new framework — so the dead package becomes, perversely,
+the most stable thing in the stack. The closing "no survivors" twists
+the stability boast into a horror tagline: nothing in that dependency
+tree is alive enough to hurt you, including, by implication, you.
